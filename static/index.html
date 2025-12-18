@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Classifier - مصنف الشوارع</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="floating-shape shape-5"></div>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <div class="container">
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-road"></i>
+                </div>
+                <h1 class="title">
+                    <span class="title-main">Street Classifier</span>
+                    <span class="title-sub">مصنف الشوارع الذكي</span>
+                </h1>
+            </div>
+            <p class="subtitle">تحليل صور الشوارع باستخدام الذكاء الاصطناعي</p>
+        </header>
+
+        <main class="main-content">
+            <div class="upload-section">
+                <div class="upload-card" id="uploadCard">
+                    <div class="upload-area" id="uploadArea">
+                        <div class="upload-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h3 class="upload-title">ارفع صورة الشارع</h3>
+                        <p class="upload-desc">اسحب وأفلت الصورة هنا أو انقر للاختيار</p>
+                        <div class="upload-formats">
+                            <span><i class="fas fa-image"></i> JPG</span>
+                            <span><i class="fas fa-image"></i> PNG</span>
+                            <span><i class="fas fa-image"></i> JPEG</span>
+                        </div>
+                        <input type="file" id="fileInput" accept="image/*" hidden>
+                    </div>
+                    
+                    <div class="preview-container" id="previewContainer" style="display: none;">
+                        <img id="previewImage" class="preview-image" alt="Preview">
+                        <button class="remove-btn" id="removeBtn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+
+                    <button class="analyze-btn" id="analyzeBtn" disabled>
+                        <span class="btn-content">
+                            <i class="fas fa-brain"></i>
+                            <span>تحليل الصورة</span>
+                        </span>
+                        <div class="btn-loader" style="display: none;">
+                            <div class="loader-spinner"></div>
+                            <span>جاري التحليل...</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="results-section" id="resultsSection" style="display: none;">
+                <div class="results-card">
+                    <div class="results-header">
+                        <div class="results-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h2 class="results-title">نتائج التحليل</h2>
+                    </div>
+
+                    <div class="top-result" id="topResult">
+                        <div class="top-result-icon" id="topResultIcon">
+                            <i class="fas fa-road"></i>
+                        </div>
+                        <div class="top-result-info">
+                            <h3 class="top-result-label" id="topResultLabel">-</h3>
+                            <div class="top-result-confidence">
+                                <span class="confidence-label">نسبة الثقة:</span>
+                                <span class="confidence-value" id="topResultConfidence">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="all-results" id="allResults">
+                    </div>
+
+                    <button class="new-analysis-btn" id="newAnalysisBtn">
+                        <i class="fas fa-redo"></i>
+                        <span>تحليل صورة جديدة</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-robot"></i>
+                    <span>مدعوم بالذكاء الاصطناعي</span>
+                </div>
+                <div class="footer-categories">
+                    <span class="category-badge broken-roads">
+                        <i class="fas fa-road-circle-exclamation"></i> طرق مكسورة
+                    </span>
+                    <span class="category-badge speed-bumps">
+                        <i class="fas fa-car-bump"></i> مطبات
+                    </span>
+                    <span class="category-badge traffic-jam">
+                        <i class="fas fa-traffic-light"></i> ازدحام
+                    </span>
+                    <span class="category-badge car-accidents">
+                        <i class="fas fa-car-burst"></i> حوادث
+                    </span>
+                    <span class="category-badge safe-streets">
+                        <i class="fas fa-road"></i> شوارع آمنة
+                    </span>
+                    <span class="category-badge street-trash">
+                        <i class="fas fa-trash"></i> نفايات
+                    </span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <i class="notification-icon fas fa-check-circle"></i>
+            <span class="notification-message"></span>
+        </div>
+    </div>
+
+    <audio id="uploadSound" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="successSound" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2190/2190-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="clickSound" preload="auto">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,900 @@
+,image_path,Broken_roads,Speed_bumps,Traffic_jam,car_accidents,safe_streets,street_trash
+0,Street_data/Broken_roads/000008.jpg,1,0,0,0,0,0
+1,Street_data/Broken_roads/000012.jpg,1,0,0,0,0,0
+2,Street_data/Broken_roads/000013.jpg,1,0,0,0,0,0
+3,Street_data/Broken_roads/000014.jpg,1,0,0,0,0,0
+4,Street_data/Broken_roads/000016.jpg,1,0,0,0,0,0
+5,Street_data/Broken_roads/000017.jpg,1,0,0,0,0,0
+6,Street_data/Broken_roads/000018.jpg,1,0,0,0,0,0
+7,Street_data/Broken_roads/000020.jpg,1,0,0,0,0,0
+8,Street_data/Broken_roads/000024.jpg,1,0,0,0,0,0
+9,Street_data/Broken_roads/000025.jpg,1,0,0,0,0,0
+10,Street_data/Broken_roads/000027.jpg,1,0,0,0,0,0
+11,Street_data/Broken_roads/044647087036.jpg,1,0,0,0,0,0
+12,Street_data/Broken_roads/08-08-2022-64196.jpg,1,0,0,0,0,1
+13,Street_data/Broken_roads/08-08-2022-77696.jpg,1,0,0,0,0,0
+14,Street_data/Broken_roads/08-08-2022-81608 (1).jpg,1,0,0,0,0,0
+15,Street_data/Broken_roads/08-08-2022-81608.jpg,1,0,0,0,0,0
+16,Street_data/Broken_roads/10_news_1737823078.jpeg,1,1,0,0,0,0
+17,Street_data/Broken_roads/117640-حفر-فى-الشوارع-الرئيسية-بالجيزة.jpeg,1,0,0,0,0,0
+18,Street_data/Broken_roads/1445301069..jpg,1,1,0,0,0,1
+19,Street_data/Broken_roads/201910291140254025.jpg,1,0,0,0,0,0
+20,Street_data/Broken_roads/20231221_141900-620x286.jpg,1,0,0,0,0,0
+21,Street_data/Broken_roads/400457300166_13992704674290325773.jpg,1,0,0,0,0,0
+22,Street_data/Broken_roads/5e73f766-2a8b-470a-b1d7-9f95414845f5-578x630.jpeg,1,0,0,0,0,0
+23,Street_data/Broken_roads/677702_p0601120816_main_New.jpg,1,0,0,0,0,0
+24,Street_data/Broken_roads/699.jpg,1,0,0,0,0,1
+25,Street_data/Broken_roads/734058.png,1,0,0,0,0,0
+26,Street_data/Broken_roads/958158_868213_main_New.jpg,1,0,0,0,0,0
+27,Street_data/Broken_roads/9776718d7d7aa839a0cd817d3fdce129.jpg,1,1,0,0,0,0
+28,Street_data/Broken_roads/990164b.jpeg,1,0,0,0,0,0
+29,Street_data/Broken_roads/Cd0ppLUVAAAbE_b.jpg,1,0,0,0,0,0
+30,Street_data/Broken_roads/EOvjG1vXUAMu5Yj.jpg,1,0,0,0,0,0
+31,Street_data/Broken_roads/EOvjG2DXsAIx7Ij.jpg,1,0,0,0,0,0
+32,Street_data/Broken_roads/EVqhBn9XsAYl4k2.jpg,1,0,0,0,0,1
+33,Street_data/Broken_roads/IMG-20230905-WA0044-1.jpg,1,0,0,0,0,0
+34,Street_data/Broken_roads/IMG-20230905-WA0045.jpg,1,0,0,0,0,1
+35,Street_data/Broken_roads/IMG-20230905-WA0046-1.jpg,1,0,0,0,0,1
+36,Street_data/Broken_roads/IMG-20230905-WA0047.jpg,1,0,0,0,0,0
+37,Street_data/Broken_roads/IMG-20230905-WA0048.jpg,1,0,0,0,0,1
+38,Street_data/Broken_roads/IMG_20210926_142340.jpg,1,0,0,0,0,0
+39,Street_data/Broken_roads/RouteCass6_692232926.jpg,1,0,0,0,0,0
+40,Street_data/Broken_roads/YemenShabab2021-09-03-03-29-46-256083.jpg,1,0,0,0,0,0
+41,Street_data/Broken_roads/advance_content_mn_yaabd_trkat_alryf_alhlby_almhfr_170426091753_b_all.jpeg,1,0,0,0,0,0
+42,Street_data/Traffic_jam/images - 2025-12-18T001608.061.jpeg,0,0,1,0,0,0
+43,Street_data/Traffic_jam/images - 2025-12-18T001613.500.jpeg,0,0,1,0,0,0
+44,Street_data/Traffic_jam/images - 2025-12-18T001616.082.jpeg,0,0,1,0,0,0
+45,Street_data/Traffic_jam/images - 2025-12-18T001620.043.jpeg,0,0,1,0,0,0
+46,Street_data/Traffic_jam/images - 2025-12-18T001624.661.jpeg,0,0,1,0,0,0
+47,Street_data/Traffic_jam/a6559b9c-2130-4cd4-8e73-eaa82bb5e29e.jpeg,0,0,1,0,0,0
+48,Street_data/Traffic_jam/images - 2025-12-18T001635.500.jpeg,0,0,1,0,0,0
+49,Street_data/Traffic_jam/images - 2025-12-18T001638.254.jpeg,0,0,1,0,0,0
+50,Street_data/Traffic_jam/images - 2025-12-18T001645.297.jpeg,0,0,1,0,0,0
+51,Street_data/Traffic_jam/images - 2025-12-18T001655.762.jpeg,0,0,1,0,0,0
+52,Street_data/Traffic_jam/images - 2025-12-18T001754.720.jpeg,0,0,1,0,0,0
+53,Street_data/Traffic_jam/images - 2025-12-18T001757.155.jpeg,0,0,1,0,0,0
+54,Street_data/Traffic_jam/images - 2025-12-18T001800.323.jpeg,0,0,1,0,0,0
+55,Street_data/Traffic_jam/images - 2025-12-18T001803.871.jpeg,0,0,1,0,0,0
+56,Street_data/Traffic_jam/images - 2025-12-18T001807.232.jpeg,0,0,1,0,0,0
+57,Street_data/Traffic_jam/images - 2025-12-18T001812.807.jpeg,0,0,1,0,0,0
+58,Street_data/Traffic_jam/images - 2025-12-18T001817.533.jpeg,0,0,1,0,0,0
+59,Street_data/Traffic_jam/images - 2025-12-18T001826.095.jpeg,0,0,1,0,0,0
+60,Street_data/Traffic_jam/images - 2025-12-18T001829.547.jpeg,0,0,1,0,0,0
+61,Street_data/Traffic_jam/images - 2025-12-18T001835.237.jpeg,0,0,1,0,0,0
+62,Street_data/Traffic_jam/main_image5c6abd560a258-2.jpg,0,0,1,0,0,0
+63,Street_data/Traffic_jam/images - 2025-12-18T001846.069.jpeg,0,0,1,0,0,0
+64,Street_data/Traffic_jam/images - 2025-12-18T001853.611.jpeg,0,0,1,0,0,0
+65,Street_data/Traffic_jam/images - 2025-12-18T001908.971.jpeg,0,0,1,0,0,0
+66,Street_data/Traffic_jam/images - 2025-12-18T001911.968.jpeg,0,0,1,0,0,0
+67,Street_data/Traffic_jam/images - 2025-12-18T001920.013.jpeg,0,0,1,0,0,0
+68,Street_data/Traffic_jam/images - 2025-12-18T001923.238.jpeg,0,0,1,0,0,0
+69,Street_data/Traffic_jam/images - 2025-12-18T001929.175.jpeg,0,0,1,0,0,0
+70,Street_data/Traffic_jam/images - 2025-12-18T001933.119.jpeg,0,0,1,0,0,0
+71,Street_data/Traffic_jam/images - 2025-12-18T001937.306.jpeg,0,0,1,0,0,0
+72,Street_data/Traffic_jam/images - 2025-12-18T001944.326.jpeg,0,0,1,0,0,0
+73,Street_data/Traffic_jam/w480.jpg,0,0,1,0,0,0
+74,Street_data/Traffic_jam/images - 2025-12-18T001955.006.jpeg,0,0,1,0,0,0
+75,Street_data/Traffic_jam/images - 2025-12-18T001957.379.jpeg,0,0,1,0,0,0
+76,Street_data/Traffic_jam/images - 2025-12-18T002002.112.jpeg,0,0,1,0,0,0
+77,Street_data/Traffic_jam/images - 2025-12-18T002005.197.jpeg,0,0,1,0,0,0
+78,Street_data/Traffic_jam/images - 2025-12-18T002012.491.jpeg,0,0,1,0,0,0
+79,Street_data/Traffic_jam/images - 2025-12-18T002019.944.jpeg,0,0,1,0,0,0
+80,Street_data/Traffic_jam/images - 2025-12-18T002026.723.jpeg,0,0,1,0,0,0
+81,Street_data/Traffic_jam/timthumb-1548876986.jpg,0,0,1,0,0,0
+82,Street_data/Traffic_jam/images - 2025-12-18T002037.539.jpeg,0,0,1,0,0,0
+83,Street_data/Traffic_jam/images - 2025-12-18T002043.937.jpeg,0,0,1,0,0,0
+84,Street_data/Traffic_jam/images - 2025-12-18T002047.761.jpeg,0,0,1,0,0,0
+85,Street_data/Traffic_jam/9998376610.jpg,0,0,1,0,0,0
+86,Street_data/Traffic_jam/5b457dc18c5003581798c24523523f86.jpeg,0,0,1,0,0,0
+87,Street_data/Traffic_jam/images - 2025-12-18T002106.848.jpeg,0,0,1,0,0,0
+88,Street_data/Traffic_jam/images - 2025-12-18T002114.119.jpeg,0,0,1,0,0,0
+89,Street_data/Traffic_jam/images - 2025-12-18T002125.500.jpeg,0,0,1,0,0,0
+90,Street_data/Traffic_jam/images - 2025-12-18T002133.081.jpeg,0,0,1,0,0,0
+91,Street_data/Traffic_jam/images - 2025-12-18T002136.485.jpeg,0,0,1,0,0,0
+92,Street_data/Traffic_jam/images - 2025-12-18T002139.587.jpeg,0,0,1,0,0,0
+93,Street_data/Traffic_jam/6ccc6882227d534772bafb2dd52d7404.jpg,0,0,1,0,0,0
+94,Street_data/Traffic_jam/9998368666.jpg,0,0,1,0,0,0
+95,Street_data/Traffic_jam/301721_1_1651998675.jpg,0,0,1,0,0,0
+96,Street_data/Traffic_jam/images - 2025-12-18T002205.123.jpeg,0,0,1,0,0,0
+97,Street_data/Traffic_jam/306015.webp,0,0,1,0,0,0
+98,Street_data/Traffic_jam/images - 2025-12-18T002214.183.jpeg,0,0,1,0,0,0
+99,Street_data/Traffic_jam/images - 2025-12-18T002220.283.jpeg,0,0,1,0,0,0
+100,Street_data/Traffic_jam/359267_48_1646287025.jpg,0,0,1,0,0,0
+101,Street_data/Traffic_jam/images - 2025-12-18T002230.630.jpeg,0,0,1,0,0,0
+102,Street_data/Traffic_jam/10895A2F-C2D8-4E2B-B61F-1665CA3D405B.jpeg,0,0,1,0,0,0
+103,Street_data/Traffic_jam/Image_7.jpg,0,0,1,0,0,0
+104,Street_data/Traffic_jam/Image_8.jpg,0,0,1,0,0,0
+105,Street_data/Traffic_jam/Image_9.jpg,0,0,1,0,0,0
+106,Street_data/Traffic_jam/Image_12.jpg,0,0,1,0,0,0
+107,Street_data/Traffic_jam/Image_13.jpg,0,0,1,0,0,0
+108,Street_data/Traffic_jam/Image_15.jpg,0,0,1,0,0,0
+109,Street_data/Traffic_jam/Image_17.jpg,0,0,1,0,0,0
+110,Street_data/Traffic_jam/Image_18.jpg,0,0,1,0,0,0
+111,Street_data/Traffic_jam/Image_20.jpeg,0,0,1,0,0,0
+112,Street_data/Traffic_jam/Image_22.webp,0,0,1,0,0,0
+113,Street_data/Traffic_jam/Image_23.jpg,0,0,1,0,0,0
+114,Street_data/Traffic_jam/Image_24.jpg,0,0,1,0,0,0
+115,Street_data/Traffic_jam/Image_25.jpg,0,0,1,0,0,0
+116,Street_data/Traffic_jam/Image_26.jpg,0,0,1,0,0,0
+117,Street_data/Traffic_jam/Image_28.jpg,0,0,1,0,0,0
+118,Street_data/Traffic_jam/Image_31.jpg,0,0,1,0,0,0
+119,Street_data/Traffic_jam/Image_32.jpg,0,0,1,0,0,0
+120,Street_data/Traffic_jam/Image_33.jpg,0,0,1,0,0,0
+121,Street_data/Traffic_jam/Image_34.jpg,0,0,1,0,0,0
+122,Street_data/Traffic_jam/Image_35.png,0,0,1,0,0,0
+123,Street_data/Traffic_jam/Image_37.jpeg,0,0,1,0,0,0
+124,Street_data/Traffic_jam/Image_38.jpg,0,0,1,0,0,0
+125,Street_data/Traffic_jam/Image_40.Jpeg,0,0,1,0,0,0
+126,Street_data/Traffic_jam/Image_41.jpg,0,0,1,0,0,0
+127,Street_data/Traffic_jam/Image_42.jpeg,0,0,1,0,0,0
+128,Street_data/Traffic_jam/Image_43.jpg,0,0,1,0,0,0
+129,Street_data/Traffic_jam/Image_44.jpg,0,0,1,0,0,0
+130,Street_data/Traffic_jam/Image_45.jpg,0,0,1,0,0,0
+131,Street_data/Traffic_jam/images - 2025-12-18T002438.402.jpeg,0,0,1,0,0,0
+132,Street_data/Traffic_jam/images - 2025-12-18T002442.271.jpeg,0,0,1,0,0,0
+133,Street_data/Traffic_jam/images - 2025-12-18T002446.337.jpeg,0,0,1,0,0,0
+134,Street_data/Traffic_jam/images - 2025-12-18T002453.128.jpeg,0,0,1,0,0,0
+135,Street_data/Traffic_jam/pic_18148_800.webp,0,0,1,0,0,0
+136,Street_data/Traffic_jam/td6bj-1736584460.jpeg,0,0,1,0,0,0
+137,Street_data/Traffic_jam/09AW20A_3107-3.jpg,0,0,1,0,0,0
+138,Street_data/Traffic_jam/images - 2025-12-18T002522.258.jpeg,0,0,1,0,0,0
+139,Street_data/Traffic_jam/images - 2025-12-18T002530.317.jpeg,0,0,1,0,0,0
+140,Street_data/Traffic_jam/images - 2025-12-18T002533.278.jpeg,0,0,1,0,0,0
+141,Street_data/Traffic_jam/images - 2025-12-18T002542.251.jpeg,0,0,1,0,0,0
+142,Street_data/Traffic_jam/images - 2025-12-18T002545.523.jpeg,0,0,1,0,0,0
+143,Street_data/Traffic_jam/a1.jpg-b76d8573-9dbc-406a-a58a-39578f6d54f8.jpg,0,0,1,0,0,0
+144,Street_data/Traffic_jam/1_1670224301.jpg,0,0,1,0,0,0
+145,Street_data/Traffic_jam/images - 2025-12-18T002603.884.jpeg,0,0,1,0,0,0
+146,Street_data/Traffic_jam/image-6.png,0,0,1,0,0,0
+147,Street_data/Traffic_jam/IMG_20251106_125247-560x315.jpg,0,0,1,0,0,0
+148,Street_data/Traffic_jam/images - 2025-12-18T002626.767.jpeg,0,0,1,0,0,0
+149,Street_data/Traffic_jam/hqdefault.jpg,0,0,1,0,0,0
+150,Street_data/Traffic_jam/zahma.jpg,0,0,1,0,0,0
+151,Street_data/Traffic_jam/images - 2025-12-18T002633.960.jpeg,0,0,1,0,0,0
+152,Street_data/Traffic_jam/images - 2025-12-18T002712.437.jpeg,0,0,1,0,0,0
+153,Street_data/Traffic_jam/means-of-transportation-traffic-congestion-thumbnail-125871.webp,0,0,1,0,0,0
+154,Street_data/Traffic_jam/Bhy_w02IQAE5YBg.jpg,0,0,1,0,0,0
+155,Street_data/Traffic_jam/images - 2025-12-18T002727.947.jpeg,0,0,1,0,0,0
+156,Street_data/Traffic_jam/Cover_01-10-2.jpg,0,0,1,0,0,0
+157,Street_data/Traffic_jam/pngtree-city-daytime-traffic-jam-and-traffic-flow-photography-map-with-pictures-image_820138.jpg,0,0,1,0,0,0
+158,Street_data/Traffic_jam/vehicles-during-the-day-on-thumbnail-206923.webp,0,0,1,0,0,0
+159,Street_data/Traffic_jam/traffic-2.jpg,0,0,1,0,0,0
+160,Street_data/Traffic_jam/images - 2025-12-18T002854.686.jpeg,0,0,1,0,0,0
+161,Street_data/Traffic_jam/images - 2025-12-18T002912.594.jpeg,0,0,1,0,0,0
+162,Street_data/Traffic_jam/images - 2025-12-18T002925.154.jpeg,0,0,1,0,0,0
+163,Street_data/Traffic_jam/000005.jpg,0,0,1,0,0,0
+164,Street_data/Traffic_jam/000007.jpg,0,0,1,0,0,0
+165,Street_data/Traffic_jam/000009.jpg,0,0,1,0,0,0
+166,Street_data/Traffic_jam/images - 2025-12-18T002642.700.jpeg,0,0,1,0,0,0
+167,Street_data/Traffic_jam/109067e4-0ed0-49bf-bcf9-bbd92fd83c35.jpeg,0,0,1,0,0,0
+168,Street_data/Traffic_jam/vehicles-during-the-day-on-thumbnail-202161.webp,0,0,1,0,0,0
+169,Street_data/Traffic_jam/19_2019-637080675935618294-561.jpg,0,0,1,0,0,0
+170,Street_data/Traffic_jam/Traffic-in-Cairo.jpg,0,0,1,0,0,0
+171,Street_data/Traffic_jam/images - 2025-12-18T002815.168.jpeg,0,0,1,0,0,0
+172,Street_data/Traffic_jam/images - 2025-12-18T002817.711.jpeg,0,0,1,0,0,0
+173,Street_data/Traffic_jam/images - 2025-12-18T002832.143.jpeg,0,0,1,0,0,0
+174,Street_data/Traffic_jam/images - 2025-12-18T002835.289.jpeg,0,0,1,0,0,0
+175,Street_data/Traffic_jam/images - 2025-12-18T002852.345.jpeg,0,0,1,0,0,0
+176,Street_data/Traffic_jam/images - 2025-12-18T002859.663.jpeg,0,0,1,0,0,0
+177,Street_data/Traffic_jam/Car-Accident-(2).jpg,0,0,1,0,0,0
+178,Street_data/Traffic_jam/khaleejtimes-arabic_2025-06-30_vqmi3aua_Screenshot_2025_06_30_174918.jpeg,0,0,1,0,0,0
+179,Street_data/Traffic_jam/000010.jpg,0,0,1,0,0,0
+180,Street_data/car_accidents/image021.jpg,0,0,0,1,0,0
+181,Street_data/car_accidents/image022.jpg,0,0,0,1,0,0
+182,Street_data/car_accidents/image026.jpg,0,0,0,1,0,0
+183,Street_data/car_accidents/image030.jpg,0,0,0,1,0,0
+184,Street_data/car_accidents/image031.jpg,0,0,0,1,0,0
+185,Street_data/car_accidents/image036.jpg,0,0,0,1,0,0
+186,Street_data/car_accidents/image039.jpg,0,0,0,1,0,0
+187,Street_data/car_accidents/image063.jpg,0,0,0,1,0,0
+188,Street_data/car_accidents/image068.jpg,0,0,0,1,0,0
+189,Street_data/car_accidents/image074.jpg,0,0,0,1,0,0
+190,Street_data/car_accidents/image076.jpg,0,0,0,1,0,0
+191,Street_data/car_accidents/image084.jpg,0,0,0,1,0,0
+192,Street_data/car_accidents/image085.jpg,0,0,0,1,0,0
+193,Street_data/car_accidents/image092.jpg,0,0,0,1,0,0
+194,Street_data/car_accidents/image117.jpg,0,0,0,1,0,0
+195,Street_data/car_accidents/image118.jpg,0,0,0,1,0,0
+196,Street_data/car_accidents/image119.jpg,0,0,0,1,0,0
+197,Street_data/car_accidents/image121.jpg,0,0,0,1,0,0
+198,Street_data/car_accidents/image122.jpg,0,0,0,1,0,0
+199,Street_data/car_accidents/image123.jpg,0,0,0,1,0,0
+200,Street_data/car_accidents/image124.jpg,0,0,0,1,0,0
+201,Street_data/car_accidents/image125.jpg,0,0,0,1,0,0
+202,Street_data/car_accidents/image126.jpg,0,0,0,1,0,0
+203,Street_data/car_accidents/image134.jpg,0,0,0,1,0,0
+204,Street_data/car_accidents/image136.jpg,0,0,0,1,0,0
+205,Street_data/car_accidents/image140.jpg,0,0,0,1,0,0
+206,Street_data/car_accidents/image145.jpg,0,0,0,1,0,0
+207,Street_data/car_accidents/image146.jpg,0,0,0,1,0,0
+208,Street_data/car_accidents/image154.jpg,0,0,0,1,0,0
+209,Street_data/car_accidents/image156.jpg,0,0,0,1,0,0
+210,Street_data/car_accidents/image159.jpg,0,0,0,1,0,0
+211,Street_data/car_accidents/image182.jpg,0,0,0,1,0,0
+212,Street_data/car_accidents/image208.jpg,0,0,0,1,0,0
+213,Street_data/car_accidents/image210.jpg,0,0,0,1,0,0
+214,Street_data/car_accidents/image213.jpg,0,0,0,1,0,0
+215,Street_data/car_accidents/image214.jpg,0,0,0,1,0,0
+216,Street_data/car_accidents/image216.jpg,0,0,0,1,0,0
+217,Street_data/car_accidents/image217.jpg,0,0,0,1,0,0
+218,Street_data/car_accidents/image222.jpg,0,0,0,1,0,0
+219,Street_data/car_accidents/image228.jpg,0,0,0,1,0,0
+220,Street_data/car_accidents/image241.jpg,0,0,0,1,0,0
+221,Street_data/car_accidents/image246.jpg,0,0,0,1,0,0
+222,Street_data/car_accidents/image247.jpg,0,0,0,1,0,0
+223,Street_data/car_accidents/image248.jpg,0,0,0,1,0,0
+224,Street_data/car_accidents/image250.jpg,0,0,0,1,0,0
+225,Street_data/car_accidents/image252.jpg,0,0,0,1,0,0
+226,Street_data/car_accidents/image264.jpg,0,0,0,1,0,0
+227,Street_data/car_accidents/image269.jpg,0,0,0,1,0,0
+228,Street_data/car_accidents/image278.jpg,0,0,0,1,0,0
+229,Street_data/car_accidents/image315.jpg,0,0,0,1,0,0
+230,Street_data/car_accidents/image317.jpg,0,0,0,1,0,0
+231,Street_data/car_accidents/image322.jpg,0,0,0,1,0,0
+232,Street_data/car_accidents/image341.jpg,0,0,0,1,0,0
+233,Street_data/car_accidents/image348.jpg,0,0,0,1,0,0
+234,Street_data/car_accidents/image359.jpg,0,0,0,1,0,0
+235,Street_data/car_accidents/image372.jpg,0,0,0,1,0,0
+236,Street_data/car_accidents/image378.jpg,0,0,0,1,0,0
+237,Street_data/car_accidents/image383.jpg,0,0,0,1,0,0
+238,Street_data/car_accidents/image389.jpg,0,0,0,1,0,0
+239,Street_data/car_accidents/image391.jpg,0,0,0,1,0,0
+240,Street_data/car_accidents/image395.jpg,0,0,0,1,0,0
+241,Street_data/car_accidents/image419.jpg,0,0,0,1,0,0
+242,Street_data/car_accidents/image423.jpg,0,0,0,1,0,0
+243,Street_data/car_accidents/image449.jpg,0,0,0,1,0,0
+244,Street_data/car_accidents/image452.jpg,0,0,0,1,0,0
+245,Street_data/car_accidents/image465.jpg,0,0,0,1,0,0
+246,Street_data/car_accidents/image469.jpg,0,0,0,1,0,0
+247,Street_data/car_accidents/image483.jpg,0,0,0,1,0,0
+248,Street_data/car_accidents/image484.jpg,0,0,0,1,0,0
+249,Street_data/car_accidents/image488.jpg,0,0,0,1,0,0
+250,Street_data/car_accidents/image492.jpg,0,0,0,1,0,0
+251,Street_data/car_accidents/image494.jpg,0,0,0,1,0,0
+252,Street_data/car_accidents/image508.jpg,0,0,0,1,0,0
+253,Street_data/car_accidents/image510.jpg,0,0,0,1,0,0
+254,Street_data/car_accidents/image521.jpg,0,0,0,1,0,0
+255,Street_data/car_accidents/image522.jpg,0,0,0,1,0,0
+256,Street_data/car_accidents/image540.jpg,0,0,0,1,0,0
+257,Street_data/car_accidents/image541.jpg,0,0,0,1,0,0
+258,Street_data/car_accidents/image544.jpg,0,0,0,1,0,0
+259,Street_data/car_accidents/image550.jpg,0,0,0,1,0,0
+260,Street_data/car_accidents/image552.jpg,0,0,0,1,0,0
+261,Street_data/car_accidents/image554.jpg,0,0,0,1,0,0
+262,Street_data/car_accidents/image558.jpg,0,0,0,1,0,0
+263,Street_data/car_accidents/image559.jpg,0,0,0,1,0,0
+264,Street_data/car_accidents/image560.jpg,0,0,0,1,0,0
+265,Street_data/car_accidents/image567.jpg,0,0,0,1,0,0
+266,Street_data/car_accidents/image568.jpg,0,0,0,1,0,0
+267,Street_data/car_accidents/image570.jpg,0,0,0,1,0,0
+268,Street_data/car_accidents/image583.jpg,0,0,0,1,0,0
+269,Street_data/car_accidents/image595.jpg,0,0,0,1,0,0
+270,Street_data/car_accidents/image596.jpg,0,0,0,1,0,0
+271,Street_data/car_accidents/image602.jpg,0,0,0,1,0,0
+272,Street_data/car_accidents/image621.jpg,0,0,0,1,0,0
+273,Street_data/car_accidents/image622.jpg,0,0,0,1,0,0
+274,Street_data/car_accidents/image625.jpg,0,0,0,1,0,0
+275,Street_data/car_accidents/image626.jpg,0,0,0,1,0,0
+276,Street_data/car_accidents/image627.jpg,0,0,0,1,0,0
+277,Street_data/car_accidents/image630.jpg,0,0,0,1,0,0
+278,Street_data/car_accidents/image633.jpg,0,0,0,1,0,0
+279,Street_data/car_accidents/image634.jpg,0,0,0,1,0,0
+280,Street_data/car_accidents/image635.jpg,0,0,0,1,0,0
+281,Street_data/car_accidents/image636.jpg,0,0,0,1,0,0
+282,Street_data/car_accidents/image651.jpg,0,0,0,1,0,0
+283,Street_data/car_accidents/image658.jpg,0,0,0,1,0,0
+284,Street_data/car_accidents/image690.jpg,0,0,0,1,0,0
+285,Street_data/car_accidents/image691.jpg,0,0,0,1,0,0
+286,Street_data/car_accidents/image692.jpg,0,0,0,1,0,0
+287,Street_data/car_accidents/image693.jpg,0,0,0,1,0,0
+288,Street_data/car_accidents/image694.jpg,0,0,0,1,0,0
+289,Street_data/car_accidents/image695.jpg,0,0,0,1,0,0
+290,Street_data/car_accidents/image696.jpg,0,0,0,1,0,0
+291,Street_data/car_accidents/image705.jpg,0,0,0,1,0,0
+292,Street_data/car_accidents/image723.jpg,0,0,0,1,0,0
+293,Street_data/car_accidents/image728.jpg,0,0,0,1,0,0
+294,Street_data/car_accidents/image734.jpg,0,0,0,1,0,0
+295,Street_data/car_accidents/image736.jpg,0,0,0,1,0,0
+296,Street_data/car_accidents/image737.jpg,0,0,0,1,0,0
+297,Street_data/car_accidents/image742.jpg,0,0,0,1,0,0
+298,Street_data/car_accidents/image751.jpg,0,0,0,1,0,0
+299,Street_data/car_accidents/image756.jpg,0,0,0,1,0,0
+300,Street_data/car_accidents/image757.jpg,0,0,0,1,0,0
+301,Street_data/car_accidents/image758.jpg,0,0,0,1,0,0
+302,Street_data/car_accidents/image759.jpg,0,0,0,1,0,0
+303,Street_data/car_accidents/image761.jpg,0,0,0,1,0,0
+304,Street_data/car_accidents/image762.jpg,0,0,0,1,0,0
+305,Street_data/car_accidents/image763.jpg,0,0,0,1,0,0
+306,Street_data/car_accidents/image769.jpg,0,0,0,1,0,0
+307,Street_data/car_accidents/image770.jpg,0,0,0,1,0,0
+308,Street_data/car_accidents/image772.jpg,0,0,0,1,0,0
+309,Street_data/car_accidents/image773.jpg,0,0,0,1,0,0
+310,Street_data/car_accidents/image775.jpg,0,0,0,1,0,0
+311,Street_data/car_accidents/image776.jpg,0,0,0,1,0,0
+312,Street_data/car_accidents/image779.jpg,0,0,0,1,0,0
+313,Street_data/car_accidents/image781.jpg,0,0,0,1,0,0
+314,Street_data/car_accidents/image783.jpg,0,0,0,1,0,0
+315,Street_data/car_accidents/image785.jpg,0,0,0,1,0,0
+316,Street_data/car_accidents/image789.jpg,0,0,0,1,0,0
+317,Street_data/car_accidents/image792.jpg,0,0,0,1,0,0
+318,Street_data/car_accidents/image793.jpg,0,0,0,1,0,0
+319,Street_data/car_accidents/image797.jpg,0,0,0,1,0,0
+320,Street_data/car_accidents/image801.jpg,0,0,0,1,0,0
+321,Street_data/car_accidents/image802.jpg,0,0,0,1,0,0
+322,Street_data/car_accidents/image803.jpg,0,0,0,1,0,0
+323,Street_data/car_accidents/image805.jpg,0,0,0,1,0,0
+324,Street_data/car_accidents/image807.jpg,0,0,0,1,0,0
+325,Street_data/car_accidents/image809.jpg,0,0,0,1,0,0
+326,Street_data/car_accidents/image810.jpg,0,0,0,1,0,0
+327,Street_data/car_accidents/image815.jpg,0,0,0,1,0,0
+328,Street_data/car_accidents/image817.jpg,0,0,0,1,0,0
+329,Street_data/car_accidents/image822.jpg,0,0,0,1,0,0
+330,Street_data/car_accidents/image823.jpg,0,0,0,1,0,0
+331,Street_data/car_accidents/image824.jpg,0,0,0,1,0,0
+332,Street_data/car_accidents/image826.jpg,0,0,0,1,0,0
+333,Street_data/car_accidents/image827.jpg,0,0,0,1,0,0
+334,Street_data/car_accidents/image833.jpg,0,0,0,1,0,0
+335,Street_data/car_accidents/image838.png,0,0,0,1,0,0
+336,Street_data/car_accidents/image839.png,0,0,0,1,0,0
+337,Street_data/car_accidents/image840.png,0,0,0,1,0,0
+338,Street_data/car_accidents/image841.png,0,0,0,1,0,0
+339,Street_data/car_accidents/image842.png,0,0,0,1,0,0
+340,Street_data/car_accidents/image844.png,0,0,0,1,0,0
+341,Street_data/car_accidents/image847.png,0,0,0,1,0,0
+342,Street_data/car_accidents/image851.png,0,0,0,1,0,0
+343,Street_data/car_accidents/image852.png,0,0,0,1,0,0
+344,Street_data/car_accidents/image853.png,0,0,0,1,0,0
+345,Street_data/car_accidents/image854.png,0,0,0,1,0,0
+346,Street_data/car_accidents/image855.png,0,0,0,1,0,0
+347,Street_data/car_accidents/image856.png,0,0,0,1,0,0
+348,Street_data/car_accidents/image857.png,0,0,0,1,0,0
+349,Street_data/car_accidents/image858.png,0,0,0,1,0,0
+350,Street_data/car_accidents/image859.png,0,0,0,1,0,0
+351,Street_data/car_accidents/image860.png,0,0,0,1,0,0
+352,Street_data/car_accidents/image863.png,0,0,0,1,0,0
+353,Street_data/Broken_roads/azilal-route-4.jpg,1,0,0,0,0,0
+354,Street_data/Broken_roads/dfqsdf-4545-dsqddf-45454.jpg,1,0,0,0,0,1
+355,Street_data/Broken_roads/driving-through-potholes.jpg,1,0,0,0,0,0
+356,Street_data/Broken_roads/fb59eaf13e97ed20c45ee4e22fdfecfb_XL.jpg,1,0,0,0,0,0
+357,Street_data/Broken_roads/file (1).jpeg,1,0,0,0,0,0
+358,Street_data/Broken_roads/file.jpeg,1,0,0,0,0,0
+359,Street_data/Broken_roads/images (1) (1).jpeg,1,0,0,0,0,0
+360,Street_data/Broken_roads/images (1) (10).jpeg,1,0,0,0,0,0
+361,Street_data/Broken_roads/images (1) (11).jpeg,1,0,0,0,0,0
+362,Street_data/Broken_roads/images (1) (12).jpeg,1,0,0,0,0,0
+363,Street_data/Broken_roads/images (1) (13).jpeg,1,0,0,0,0,0
+364,Street_data/Broken_roads/images (1) (14).jpeg,1,0,0,0,0,0
+365,Street_data/Broken_roads/images (1) (15).jpeg,1,1,0,0,0,0
+366,Street_data/Broken_roads/images (1) (16).jpeg,1,0,0,0,0,0
+367,Street_data/Broken_roads/images (1) (17).jpeg,1,0,0,0,0,0
+368,Street_data/Broken_roads/images (1) (18).jpeg,1,0,0,0,0,1
+369,Street_data/Broken_roads/images (1) (19).jpeg,1,0,0,0,0,0
+370,Street_data/Broken_roads/images (1) (2).jpeg,1,0,0,0,0,0
+371,Street_data/Broken_roads/images (1) (20).jpeg,1,0,0,0,0,0
+372,Street_data/Broken_roads/images (1) (21).jpeg,1,0,0,0,0,0
+373,Street_data/Broken_roads/images (1) (22).jpeg,1,0,0,0,0,0
+374,Street_data/Broken_roads/images (1) (23).jpeg,1,0,0,0,0,0
+375,Street_data/Broken_roads/images (1) (24).jpeg,1,0,0,0,0,0
+376,Street_data/Broken_roads/images (1) (25).jpeg,1,0,0,0,0,0
+377,Street_data/Broken_roads/images (1) (26).jpeg,1,0,0,0,0,0
+378,Street_data/Broken_roads/images (1) (27).jpeg,1,0,0,0,0,0
+379,Street_data/Broken_roads/images (1) (28).jpeg,1,0,0,0,0,1
+380,Street_data/Broken_roads/images (1) (29).jpeg,1,0,0,0,0,0
+381,Street_data/Broken_roads/images (1) (3).jpeg,1,0,0,0,0,0
+382,Street_data/Broken_roads/images (1) (30).jpeg,1,0,0,0,0,0
+383,Street_data/Broken_roads/images (1) (31).jpeg,1,0,0,0,0,0
+384,Street_data/Broken_roads/images (1) (4).jpeg,1,0,0,0,0,0
+385,Street_data/Broken_roads/images (1) (5).jpeg,1,0,0,0,0,0
+386,Street_data/Broken_roads/images (1) (6).jpeg,1,1,0,0,0,1
+387,Street_data/Broken_roads/images (1) (7).jpeg,1,0,0,0,0,0
+388,Street_data/Broken_roads/images (1) (8).jpeg,1,0,0,0,0,0
+389,Street_data/Broken_roads/images (1) (9).jpeg,1,1,0,0,0,0
+390,Street_data/Broken_roads/images (5) (10).jpeg,1,0,0,0,0,1
+391,Street_data/Broken_roads/images (5) (11).jpeg,1,0,0,0,0,0
+392,Street_data/Broken_roads/images (5) (12).jpeg,1,0,0,0,0,0
+393,Street_data/Broken_roads/images (5) (13).jpeg,1,0,0,0,0,0
+394,Street_data/Broken_roads/images (5) (14).jpeg,1,0,0,0,0,0
+395,Street_data/Broken_roads/images (5) (15).jpeg,1,0,0,0,0,0
+396,Street_data/Broken_roads/images (5) (16).jpeg,1,0,0,0,0,1
+397,Street_data/Broken_roads/images (5) (17).jpeg,1,0,0,0,0,0
+398,Street_data/Broken_roads/images (5) (18).jpeg,1,0,0,0,0,0
+399,Street_data/Broken_roads/images (5) (19).jpeg,1,0,0,0,0,0
+400,Street_data/Broken_roads/images (5) (2).jpeg,1,0,0,0,0,0
+401,Street_data/Broken_roads/images (5) (20).jpeg,1,0,0,0,0,0
+402,Street_data/Broken_roads/images (5) (21).jpeg,1,0,0,0,0,0
+403,Street_data/Broken_roads/images (5) (22).jpeg,1,0,0,0,0,0
+404,Street_data/Broken_roads/images (5) (23).jpeg,1,0,0,0,0,0
+405,Street_data/Broken_roads/images (5) (24).jpeg,1,0,0,0,0,0
+406,Street_data/Broken_roads/images (5) (25).jpeg,1,0,0,0,0,0
+407,Street_data/Broken_roads/images (5) (26).jpeg,1,0,0,0,0,0
+408,Street_data/Broken_roads/images (5) (27).jpeg,1,0,0,0,0,0
+409,Street_data/Broken_roads/images (5) (28).jpeg,1,0,0,0,0,0
+410,Street_data/Broken_roads/images (5) (29).jpeg,1,0,0,0,0,1
+411,Street_data/Broken_roads/images (5) (3).jpeg,1,0,0,0,0,0
+412,Street_data/Broken_roads/images (5) (30).jpeg,1,0,0,0,0,0
+413,Street_data/Broken_roads/images (5) (31).jpeg,1,0,0,0,0,0
+414,Street_data/Broken_roads/images (5) (4).jpeg,1,0,0,0,0,0
+415,Street_data/Broken_roads/images (5) (5).jpeg,1,0,0,0,0,0
+416,Street_data/Broken_roads/images (5) (6).jpeg,1,0,0,0,0,0
+417,Street_data/Broken_roads/images (5) (7).jpeg,1,0,0,0,0,0
+418,Street_data/Broken_roads/images (5) (8).jpeg,1,0,0,0,0,0
+419,Street_data/Broken_roads/images (5) (9).jpeg,1,0,0,0,0,1
+420,Street_data/Broken_roads/images (6) (1).jpeg,1,0,0,0,0,0
+421,Street_data/Broken_roads/images (6) (10).jpeg,1,0,0,0,0,0
+422,Street_data/Broken_roads/images (6) (11).jpeg,1,0,0,0,0,1
+423,Street_data/Broken_roads/images (6) (12).jpeg,1,0,0,0,0,1
+424,Street_data/Broken_roads/images (6) (13).jpeg,1,0,0,0,0,0
+425,Street_data/Broken_roads/images (6) (14).jpeg,1,0,0,0,0,1
+426,Street_data/Broken_roads/images (6) (15).jpeg,1,0,0,0,0,0
+427,Street_data/Broken_roads/images (6) (2).jpeg,1,0,0,0,0,0
+428,Street_data/Broken_roads/images (6) (3).jpeg,1,0,0,0,0,0
+429,Street_data/Broken_roads/images (6) (5).jpeg,1,0,0,0,0,0
+430,Street_data/Broken_roads/images (6) (6).jpeg,1,0,0,0,0,1
+431,Street_data/Broken_roads/images (6) (7).jpeg,1,0,0,0,0,0
+432,Street_data/Broken_roads/images (6) (8).jpeg,1,0,0,0,0,0
+433,Street_data/Broken_roads/images (6) (9).jpeg,1,0,0,0,0,0
+434,Street_data/Broken_roads/images (7) (8).jpeg,1,0,0,0,0,1
+435,Street_data/Broken_roads/images (74).jpeg,1,0,0,0,0,0
+436,Street_data/Broken_roads/images (8) (19).jpeg,1,0,0,0,0,1
+437,Street_data/Broken_roads/images (8) (3).jpeg,1,0,0,0,0,1
+438,Street_data/Broken_roads/images (8) (6).jpeg,1,0,0,0,0,0
+439,Street_data/Broken_roads/images (92).jpeg,1,0,0,0,0,0
+440,Street_data/Broken_roads/images - 2025-12-17T231101.907.jpeg,1,0,0,0,0,0
+441,Street_data/Broken_roads/images - 2025-12-17T231314.682.jpeg,1,1,0,0,0,0
+442,Street_data/Broken_roads/images - 2025-12-17T231639.905.jpeg,1,0,0,0,0,0
+443,Street_data/Broken_roads/images - 2025-12-17T231902.749.jpeg,1,0,0,0,0,0
+444,Street_data/Broken_roads/images - 2025-12-17T232703.414.jpeg,1,0,0,0,0,1
+445,Street_data/Broken_roads/images - 2025-12-17T232740.610.jpeg,1,0,0,0,0,0
+446,Street_data/Broken_roads/images - 2025-12-17T232918.845.jpeg,1,0,0,0,0,0
+447,Street_data/Broken_roads/images - 2025-12-17T232926.455.jpeg,1,0,0,0,0,0
+448,Street_data/Broken_roads/images - 2025-12-17T233058.566.jpeg,1,0,0,0,0,0
+449,Street_data/Broken_roads/images - 2025-12-17T233239.392.jpeg,1,0,0,0,0,0
+450,Street_data/Broken_roads/loc-26.jpg,1,0,0,0,0,0
+451,Street_data/Broken_roads/maxresdefault.jpg,1,0,0,0,0,0
+452,Street_data/Broken_roads/route1_169401838.jpg,1,0,0,0,0,0
+453,Street_data/Broken_roads/sabq_2025-04-28_0hzbasg4_30c0abd1-1c8d-4640-ab16-f3dd567c50f9.jpeg,1,0,0,0,0,0
+454,Street_data/Broken_roads/sabq_2025-04-28_h29nytr5_b964b246-540a-4e90-8b42-8f48439c9632.jpeg,1,0,0,0,0,0
+455,Street_data/Speed_bumps/000004.jpg,0,1,0,0,1,0
+456,Street_data/Speed_bumps/000005.jpg,0,1,0,0,1,0
+457,Street_data/Speed_bumps/000007.jpg,1,1,0,0,0,0
+458,Street_data/Speed_bumps/000008.jpg,0,1,0,0,1,0
+459,Street_data/Speed_bumps/000009.jpg,0,1,0,0,1,0
+460,Street_data/Speed_bumps/09AW36D_2402-DAM-2.jpg,0,1,0,0,1,0
+461,Street_data/Speed_bumps/133309-مطب-صناعى-خاضع-للمواصفات-الفنية.jpg,0,1,0,0,1,0
+462,Street_data/Speed_bumps/18841451091620404174.jpg,0,1,0,0,1,1
+463,Street_data/Speed_bumps/200307-الأهالى-يقيمون-مطبات-عشوائية-بالطرق.jpg,0,1,0,0,1,0
+464,Street_data/Speed_bumps/201706260259545954.jpg,0,1,0,0,1,0
+465,Street_data/Speed_bumps/20170726_1501065584-42783.jpg,0,1,0,0,1,0
+466,Street_data/Speed_bumps/201911200752355235.jpg,0,1,0,0,1,0
+467,Street_data/Speed_bumps/31.jpg,0,1,0,0,1,0
+468,Street_data/Speed_bumps/481.jpg,0,1,0,0,1,0
+469,Street_data/Speed_bumps/609.jpg,0,1,0,0,1,0
+470,Street_data/Speed_bumps/750.jpg,0,1,0,0,1,0
+471,Street_data/Speed_bumps/968488.jpg,0,1,0,0,1,0
+472,Street_data/Speed_bumps/Screenshot_20241206_132759_Google.webp,0,1,0,0,1,0
+473,Street_data/Speed_bumps/WhatsApp-Image-2025-07-19-a-14.41.01_ef014aa2-750x430.jpg,0,1,0,0,1,0
+474,Street_data/Speed_bumps/alsabaah-46637.jpg,0,1,0,0,1,0
+475,Street_data/Speed_bumps/d7d5fb73dbad65b740bb943c5d1cec2f.jpg,0,1,0,0,1,0
+476,Street_data/Speed_bumps/fab308bd-wm987987_2.jpg,0,1,0,0,1,0
+477,Street_data/Speed_bumps/file (2).jpeg,0,1,0,0,1,0
+478,Street_data/Speed_bumps/images (1).jpg,0,1,0,0,1,0
+479,Street_data/Speed_bumps/images (100).jpeg,0,1,0,0,1,0
+480,Street_data/Speed_bumps/images (17).jpeg,0,1,0,0,1,0
+481,Street_data/Speed_bumps/images (18).jpeg,0,1,0,0,1,0
+482,Street_data/Speed_bumps/images (19).jpeg,0,1,0,0,1,0
+483,Street_data/Speed_bumps/images (20).jpeg,0,1,0,0,1,0
+484,Street_data/Speed_bumps/images (21).jpeg,0,1,0,0,1,0
+485,Street_data/Speed_bumps/images (22).jpeg,0,1,0,0,1,0
+486,Street_data/Speed_bumps/images (23).jpeg,0,1,0,0,1,0
+487,Street_data/Speed_bumps/images (24).jpeg,0,1,0,0,1,0
+488,Street_data/Speed_bumps/images (25).jpeg,0,1,0,0,1,0
+489,Street_data/Speed_bumps/images (26).jpeg,1,1,0,0,0,0
+490,Street_data/Speed_bumps/images (27).jpeg,0,1,0,0,1,0
+491,Street_data/Speed_bumps/images (28).jpeg,1,1,0,0,0,0
+492,Street_data/Speed_bumps/images (29).jpeg,0,1,0,0,1,0
+493,Street_data/Speed_bumps/images (30).jpeg,0,1,0,0,1,0
+494,Street_data/Speed_bumps/images (31).jpeg,0,1,0,0,1,0
+495,Street_data/Speed_bumps/images (32).jpeg,1,1,0,0,0,0
+496,Street_data/Speed_bumps/images (33).jpeg,1,1,0,0,0,0
+497,Street_data/Speed_bumps/images (34).jpeg,0,1,0,0,1,0
+498,Street_data/Speed_bumps/images (35).jpeg,0,1,0,0,1,0
+499,Street_data/Speed_bumps/images (36).jpeg,1,1,0,0,0,0
+500,Street_data/Speed_bumps/images (37).jpeg,1,1,0,0,0,0
+501,Street_data/Speed_bumps/images (38).jpeg,0,1,0,0,1,0
+502,Street_data/Speed_bumps/images (39).jpeg,0,1,0,0,1,0
+503,Street_data/Speed_bumps/images (4).jpg,0,1,0,0,1,0
+504,Street_data/Speed_bumps/images (40).jpeg,0,1,0,0,1,0
+505,Street_data/Speed_bumps/images (41).jpeg,0,1,0,0,1,0
+506,Street_data/Speed_bumps/images (42).jpeg,0,1,0,0,1,0
+507,Street_data/Speed_bumps/images (43).jpeg,0,1,0,0,1,0
+508,Street_data/Speed_bumps/images (44).jpeg,0,1,0,0,1,0
+509,Street_data/Speed_bumps/images (45).jpeg,0,1,0,0,1,0
+510,Street_data/Speed_bumps/images (46).jpeg,0,1,0,0,1,0
+511,Street_data/Speed_bumps/images (47).jpeg,0,1,0,0,1,0
+512,Street_data/Speed_bumps/images (48).jpeg,0,1,0,0,1,0
+513,Street_data/Speed_bumps/images (49).jpeg,0,1,0,0,1,0
+514,Street_data/Speed_bumps/images (5).jpg,0,1,0,0,1,0
+515,Street_data/Speed_bumps/images (50).jpeg,0,1,0,0,1,0
+516,Street_data/Speed_bumps/images (51).jpeg,0,1,0,0,1,0
+517,Street_data/Speed_bumps/images (52).jpeg,0,1,0,0,1,0
+518,Street_data/Speed_bumps/images (53).jpeg,0,1,0,0,1,0
+519,Street_data/Speed_bumps/images (54).jpeg,0,1,0,0,1,0
+520,Street_data/Speed_bumps/images (55).jpeg,0,1,0,0,1,0
+521,Street_data/Speed_bumps/images (56).jpeg,0,1,0,0,1,0
+522,Street_data/Speed_bumps/images (57).jpeg,0,1,0,0,1,0
+523,Street_data/Speed_bumps/images (58).jpeg,1,1,0,0,0,0
+524,Street_data/Speed_bumps/images (59).jpeg,0,1,0,0,1,0
+525,Street_data/Speed_bumps/images (60).jpeg,1,1,0,0,0,0
+526,Street_data/Speed_bumps/images (61).jpeg,0,1,0,0,1,0
+527,Street_data/Speed_bumps/images (62).jpeg,0,1,0,0,1,0
+528,Street_data/Speed_bumps/images (63).jpeg,0,1,0,0,1,0
+529,Street_data/Speed_bumps/images (64).jpeg,0,1,0,0,1,0
+530,Street_data/Speed_bumps/images (65).jpeg,0,1,0,0,1,0
+531,Street_data/Speed_bumps/images (66).jpeg,1,1,0,0,0,0
+532,Street_data/Speed_bumps/images (67).jpeg,0,1,0,0,1,0
+533,Street_data/Speed_bumps/images (68).jpeg,1,1,0,0,0,0
+534,Street_data/Speed_bumps/images (69).jpeg,0,1,0,0,1,0
+535,Street_data/Speed_bumps/images (70).jpeg,0,1,0,0,1,0
+536,Street_data/Speed_bumps/images (71).jpeg,0,1,0,0,1,0
+537,Street_data/Speed_bumps/images (72).jpeg,0,1,0,0,1,0
+538,Street_data/Speed_bumps/images (73).jpeg,0,1,0,0,1,0
+539,Street_data/Speed_bumps/images (75).jpeg,1,1,0,0,0,0
+540,Street_data/Speed_bumps/images (76).jpeg,0,1,0,0,1,0
+541,Street_data/Speed_bumps/images (77).jpeg,0,1,0,0,1,0
+542,Street_data/Speed_bumps/images (78).jpeg,0,1,0,0,1,0
+543,Street_data/Speed_bumps/images (79).jpeg,0,1,0,0,1,0
+544,Street_data/Speed_bumps/images (80).jpeg,0,1,0,0,1,0
+545,Street_data/Speed_bumps/images (81).jpeg,0,1,0,0,1,0
+546,Street_data/Speed_bumps/images (82).jpeg,0,1,0,0,1,1
+547,Street_data/Speed_bumps/images (83).jpeg,1,1,0,0,0,0
+548,Street_data/Speed_bumps/images (84).jpeg,0,1,0,0,1,0
+549,Street_data/Speed_bumps/images (85).jpeg,0,1,0,0,1,0
+550,Street_data/Speed_bumps/images (86).jpeg,0,1,0,0,1,0
+551,Street_data/Speed_bumps/images (87).jpeg,0,1,0,0,1,0
+552,Street_data/Speed_bumps/images (88).jpeg,0,1,0,0,1,0
+553,Street_data/Speed_bumps/images (89).jpeg,0,1,0,0,1,0
+554,Street_data/Speed_bumps/images (90).jpeg,0,1,0,0,1,0
+555,Street_data/Speed_bumps/images (91).jpeg,1,1,0,0,0,0
+556,Street_data/Speed_bumps/images (93).jpeg,1,1,0,0,0,0
+557,Street_data/Speed_bumps/images (94).jpeg,0,1,0,0,1,0
+558,Street_data/Speed_bumps/images (95).jpeg,0,1,0,0,1,0
+559,Street_data/Speed_bumps/images (98).jpeg,0,1,0,0,1,0
+560,Street_data/Speed_bumps/images (99).jpeg,0,1,0,0,1,0
+561,Street_data/Speed_bumps/images - 2025-12-17T230643.723.jpeg,0,1,0,0,1,0
+562,Street_data/Speed_bumps/images - 2025-12-17T230743.073.jpeg,0,1,0,0,1,0
+563,Street_data/Speed_bumps/images - 2025-12-17T230751.249.jpeg,0,1,0,0,1,0
+564,Street_data/Speed_bumps/images - 2025-12-17T230804.175.jpeg,0,1,0,0,1,0
+565,Street_data/Speed_bumps/images - 2025-12-17T230807.241.jpeg,0,1,0,0,1,0
+566,Street_data/Speed_bumps/images - 2025-12-17T230824.959.jpeg,1,1,0,0,0,0
+567,Street_data/Speed_bumps/images - 2025-12-17T230855.056.jpeg,0,1,0,0,1,0
+568,Street_data/Speed_bumps/images - 2025-12-17T230912.573.jpeg,0,1,0,0,1,0
+569,Street_data/Speed_bumps/images - 2025-12-17T230915.997.jpeg,0,1,0,0,1,0
+570,Street_data/Speed_bumps/images - 2025-12-17T230926.955.jpeg,0,1,0,0,1,0
+571,Street_data/Speed_bumps/images - 2025-12-17T231139.537.jpeg,1,1,0,0,0,0
+572,Street_data/Speed_bumps/images - 2025-12-17T231146.012.jpeg,0,1,0,0,1,0
+573,Street_data/Speed_bumps/images - 2025-12-17T231159.549.jpeg,1,1,0,0,0,0
+574,Street_data/Speed_bumps/images - 2025-12-17T231208.952.jpeg,0,1,0,0,1,0
+575,Street_data/Speed_bumps/images - 2025-12-17T231231.822.jpeg,0,1,0,0,1,0
+576,Street_data/Speed_bumps/images - 2025-12-17T231322.636.jpeg,0,1,0,0,1,0
+577,Street_data/Speed_bumps/images - 2025-12-17T231329.263.jpeg,0,1,0,0,1,0
+578,Street_data/Speed_bumps/images - 2025-12-17T231408.979.jpeg,0,1,0,0,1,0
+579,Street_data/Speed_bumps/images - 2025-12-17T231412.877.jpeg,0,1,0,0,1,1
+580,Street_data/Speed_bumps/images - 2025-12-17T231428.589.jpeg,0,1,0,0,1,1
+581,Street_data/Speed_bumps/images - 2025-12-17T231431.852.jpeg,0,1,0,0,1,0
+582,Street_data/Speed_bumps/images - 2025-12-17T231435.992.jpeg,1,1,0,0,0,0
+583,Street_data/Speed_bumps/images - 2025-12-17T231448.651.jpeg,0,1,0,0,1,0
+584,Street_data/Speed_bumps/images - 2025-12-17T231502.035.jpeg,0,1,0,0,1,0
+585,Street_data/Speed_bumps/images - 2025-12-17T231509.145.jpeg,0,1,0,0,1,0
+586,Street_data/Speed_bumps/images - 2025-12-17T231509.923.jpeg,0,1,0,0,1,0
+587,Street_data/Speed_bumps/images - 2025-12-17T231513.098.jpeg,0,1,0,0,1,0
+588,Street_data/Speed_bumps/images - 2025-12-17T231526.130.jpeg,0,1,0,0,1,0
+589,Street_data/Speed_bumps/images - 2025-12-17T231539.300.jpeg,1,1,0,0,0,0
+590,Street_data/Speed_bumps/images - 2025-12-17T231550.025.jpeg,1,1,0,0,0,0
+591,Street_data/Speed_bumps/images - 2025-12-17T231553.252.jpeg,1,1,0,0,0,0
+592,Street_data/Speed_bumps/images - 2025-12-17T231602.760.jpeg,0,1,0,0,1,0
+593,Street_data/Speed_bumps/images - 2025-12-17T231616.488.jpeg,0,1,0,0,1,0
+594,Street_data/Speed_bumps/images - 2025-12-17T231633.087.jpeg,0,1,0,0,1,0
+595,Street_data/Speed_bumps/images - 2025-12-17T231646.518.jpeg,0,1,0,0,1,0
+596,Street_data/Speed_bumps/images - 2025-12-17T231702.194.jpeg,1,1,0,0,0,0
+597,Street_data/Speed_bumps/images - 2025-12-17T231705.142.jpeg,1,1,0,0,0,0
+598,Street_data/Speed_bumps/images - 2025-12-17T231712.642.jpeg,0,1,0,0,1,0
+599,Street_data/Speed_bumps/images - 2025-12-17T231720.836.jpeg,0,1,0,0,1,0
+600,Street_data/Speed_bumps/images - 2025-12-17T231723.378.jpeg,0,1,0,0,1,0
+601,Street_data/Speed_bumps/images - 2025-12-17T231727.337.jpeg,0,1,0,0,1,0
+602,Street_data/Speed_bumps/images - 2025-12-17T231734.580.jpeg,0,1,0,0,1,0
+603,Street_data/Speed_bumps/images - 2025-12-17T231751.911.jpeg,0,1,0,0,1,0
+604,Street_data/Speed_bumps/images - 2025-12-17T231800.643.jpeg,0,1,0,0,1,0
+605,Street_data/Speed_bumps/images - 2025-12-17T231807.252.jpeg,0,1,0,0,1,0
+606,Street_data/Speed_bumps/images - 2025-12-17T231814.592.jpeg,0,1,0,0,1,0
+607,Street_data/Speed_bumps/images - 2025-12-17T231822.433.jpeg,0,1,0,0,1,0
+608,Street_data/Speed_bumps/images - 2025-12-17T231901.005.jpeg,1,1,0,0,0,0
+609,Street_data/Speed_bumps/images - 2025-12-17T231915.089.jpeg,0,1,0,0,1,0
+610,Street_data/Speed_bumps/images - 2025-12-17T231936.378.jpeg,0,1,0,0,1,0
+611,Street_data/Speed_bumps/ralentisseur-dos-d-ane-compressed-1320x880-1.jpg,0,1,0,0,1,0
+612,Street_data/Speed_bumps/smal1201112144956.jpg,0,1,0,0,1,0
+613,Street_data/Speed_bumps/uploads_imported_images_data_20190902_images_200692.jpg,0,1,0,0,1,0
+614,Street_data/Speed_bumps/المطبات-800x450.jpg,0,1,0,0,1,0
+615,Street_data/safe_streets/000003.jpg,0,0,0,0,1,0
+616,Street_data/safe_streets/000004.jpg,0,0,0,0,1,0
+617,Street_data/safe_streets/000006.jpg,0,0,0,0,1,0
+618,Street_data/safe_streets/000010.jpg,0,0,0,0,1,0
+619,Street_data/safe_streets/10214925361584703265.jpg,0,0,0,0,1,0
+620,Street_data/safe_streets/10257910251587737081.jpg,0,0,0,0,1,0
+621,Street_data/safe_streets/103049.jpg,0,0,0,0,1,0
+622,Street_data/safe_streets/16263804831584703262.jpg,0,0,0,0,1,0
+623,Street_data/safe_streets/1815609731587737089.jpg,0,0,0,0,1,0
+624,Street_data/safe_streets/201809200131533153.jpg,0,0,0,0,1,0
+625,Street_data/safe_streets/202007210247434743.jpg,0,0,0,0,1,0
+626,Street_data/safe_streets/20221129101750536.jpg,0,0,0,0,1,0
+627,Street_data/safe_streets/2025-03-28-1743188905.webp,0,0,0,0,1,0
+628,Street_data/safe_streets/2025_1_3_13_13_59_587.webp,0,0,0,0,1,0
+629,Street_data/safe_streets/250px-Destroyed_by_an_airstrike.jpeg,0,0,0,0,1,0
+630,Street_data/safe_streets/82330.jpg,0,0,0,0,1,0
+631,Street_data/safe_streets/82393.jpg,0,0,0,0,1,0
+632,Street_data/safe_streets/ArKaSf6CMAAThdN.jpg,0,0,0,0,1,0
+633,Street_data/safe_streets/Bf2AqTslmzli1XXDIaipqY8CFH4cB9Ez1-1.jpg,0,0,0,0,1,0
+634,Street_data/safe_streets/EMXdLrTWwAA-qCv-720x430.jpg,0,0,0,0,1,0
+635,Street_data/safe_streets/Hira-Street-Jeddah55-1.jpg,0,0,0,0,1,0
+636,Street_data/safe_streets/IMG_0606.jpg,0,0,0,0,1,0
+637,Street_data/safe_streets/Picsart_24-11-27_21-04-21-902.jpg,1,0,0,0,0,0
+638,Street_data/safe_streets/Report-السبعين-ساحة-للاستعراض-السياسي-ومكان-للحوادث-المؤسفة.jpeg,0,0,0,0,1,0
+639,Street_data/safe_streets/a-of-the-road-cars-thumbnail-71230.jpeg,0,0,0,0,1,0
+640,Street_data/safe_streets/al-sahafa-street-riyadh1-1-67a09d9d29ab8.webp,0,0,0,0,1,0
+641,Street_data/safe_streets/asphalt-roads-and-streets-in-thumbnail-107790.webp,0,0,0,0,1,0
+642,Street_data/safe_streets/car-traffic-at-sunset-in-thumbnail-102364.webp,0,0,0,0,1,0
+643,Street_data/safe_streets/image.jpeg,0,0,0,0,1,0
+644,Street_data/safe_streets/images (6).jpg,0,0,0,0,1,0
+645,Street_data/safe_streets/images (7).jpg,0,0,0,0,1,0
+646,Street_data/safe_streets/images - 2025-12-17T232054.389.jpeg,0,0,0,0,1,0
+647,Street_data/safe_streets/images - 2025-12-17T232056.756.jpeg,1,0,0,0,0,0
+648,Street_data/safe_streets/images - 2025-12-17T232059.300.jpeg,0,0,0,0,1,0
+649,Street_data/safe_streets/images - 2025-12-17T232131.569.jpeg,0,0,0,0,1,0
+650,Street_data/safe_streets/images - 2025-12-17T232136.205.jpeg,0,0,0,0,1,0
+651,Street_data/safe_streets/images - 2025-12-17T232141.248.jpeg,0,0,0,0,1,0
+652,Street_data/safe_streets/images - 2025-12-17T232201.441.jpeg,0,1,0,0,1,0
+653,Street_data/safe_streets/images - 2025-12-17T232308.350.jpeg,0,0,0,0,1,0
+654,Street_data/safe_streets/images - 2025-12-17T232315.290.jpeg,0,0,0,0,1,0
+655,Street_data/safe_streets/images - 2025-12-17T232338.989.jpeg,0,0,0,0,1,0
+656,Street_data/safe_streets/images - 2025-12-17T232351.241.jpeg,0,0,0,0,1,0
+657,Street_data/safe_streets/images - 2025-12-17T232404.153.jpeg,0,0,0,0,1,0
+658,Street_data/safe_streets/images - 2025-12-17T232421.719.jpeg,0,0,0,0,1,0
+659,Street_data/safe_streets/images - 2025-12-17T232434.638.jpeg,0,0,0,0,1,0
+660,Street_data/safe_streets/images - 2025-12-17T232454.942.jpeg,0,0,0,0,1,0
+661,Street_data/safe_streets/images - 2025-12-17T232520.333.jpeg,0,0,0,0,1,0
+662,Street_data/safe_streets/images - 2025-12-17T232524.418.jpeg,0,0,0,0,1,0
+663,Street_data/safe_streets/images - 2025-12-17T232537.911.jpeg,0,0,0,0,1,0
+664,Street_data/safe_streets/images - 2025-12-17T232546.176.jpeg,0,0,0,0,1,0
+665,Street_data/safe_streets/images - 2025-12-17T232706.211.jpeg,0,0,0,0,1,0
+666,Street_data/safe_streets/images - 2025-12-17T232713.762.jpeg,0,0,0,0,1,0
+667,Street_data/safe_streets/images - 2025-12-17T232733.524.jpeg,0,0,0,0,1,0
+668,Street_data/safe_streets/images - 2025-12-17T232736.166.jpeg,0,0,0,0,1,0
+669,Street_data/safe_streets/images - 2025-12-17T232834.321.jpeg,0,0,0,0,1,0
+670,Street_data/safe_streets/images - 2025-12-17T232837.159.jpeg,0,0,0,0,1,0
+671,Street_data/safe_streets/images - 2025-12-17T232841.388.jpeg,0,0,0,0,1,0
+672,Street_data/safe_streets/images - 2025-12-17T232845.014.jpeg,0,0,0,0,1,1
+673,Street_data/safe_streets/images - 2025-12-17T232848.727.jpeg,0,0,0,0,1,0
+674,Street_data/safe_streets/images - 2025-12-17T232854.548.jpeg,0,0,0,0,1,0
+675,Street_data/safe_streets/images - 2025-12-17T232913.551.jpeg,0,0,0,0,1,0
+676,Street_data/safe_streets/images - 2025-12-17T232922.019.jpeg,0,0,0,0,1,0
+677,Street_data/safe_streets/images - 2025-12-17T232954.403.jpeg,0,0,0,0,1,0
+678,Street_data/safe_streets/images - 2025-12-17T233018.264.jpeg,0,0,0,0,1,0
+679,Street_data/safe_streets/images - 2025-12-17T233021.090.jpeg,0,0,0,0,1,0
+680,Street_data/safe_streets/images - 2025-12-17T233129.806.jpeg,0,0,0,0,1,0
+681,Street_data/safe_streets/images - 2025-12-17T233150.602.jpeg,0,0,0,0,1,1
+682,Street_data/safe_streets/images - 2025-12-17T233158.247.jpeg,0,0,0,0,1,0
+683,Street_data/safe_streets/images - 2025-12-17T233203.699.jpeg,1,0,0,0,0,0
+684,Street_data/safe_streets/images - 2025-12-17T233211.666.jpeg,0,0,0,0,1,0
+685,Street_data/safe_streets/images - 2025-12-17T233309.033.jpeg,0,0,0,0,1,0
+686,Street_data/safe_streets/images - 2025-12-17T233313.139.jpeg,0,0,0,0,1,0
+687,Street_data/safe_streets/images - 2025-12-17T233329.400.jpeg,0,0,0,0,1,0
+688,Street_data/safe_streets/images - 2025-12-17T233331.282.jpeg,0,0,0,0,1,0
+689,Street_data/safe_streets/images - 2025-12-17T233341.274.jpeg,0,0,0,0,1,0
+690,Street_data/safe_streets/images - 2025-12-17T233351.323.jpeg,0,0,0,0,1,0
+691,Street_data/safe_streets/images - 2025-12-17T233358.878.jpeg,0,0,0,0,1,0
+692,Street_data/safe_streets/images - 2025-12-17T233409.503.jpeg,0,0,0,0,1,0
+693,Street_data/safe_streets/images - 2025-12-17T233415.541.jpeg,0,0,0,0,1,0
+694,Street_data/safe_streets/images - 2025-12-17T233625.017.jpeg,0,0,0,0,1,0
+695,Street_data/safe_streets/images - 2025-12-17T233637.182.jpeg,0,0,0,0,1,0
+696,Street_data/safe_streets/images - 2025-12-17T233639.505.jpeg,0,0,0,0,1,1
+697,Street_data/safe_streets/images - 2025-12-17T233648.896.jpeg,0,0,0,0,1,0
+698,Street_data/safe_streets/images - 2025-12-17T233658.730.jpeg,0,0,0,0,1,0
+699,Street_data/safe_streets/images - 2025-12-17T233704.063.jpeg,0,0,0,0,1,0
+700,Street_data/safe_streets/images - 2025-12-17T233715.870.jpeg,0,0,0,0,1,0
+701,Street_data/safe_streets/images - 2025-12-17T233737.619.jpeg,0,1,0,0,1,0
+702,Street_data/safe_streets/images - 2025-12-17T233839.835.jpeg,0,0,0,0,1,0
+703,Street_data/safe_streets/images - 2025-12-17T233842.999.jpeg,0,0,0,0,1,0
+704,Street_data/safe_streets/images - 2025-12-17T233851.726.jpeg,0,0,0,0,1,0
+705,Street_data/safe_streets/images - 2025-12-17T234003.200.jpeg,0,0,0,0,1,0
+706,Street_data/safe_streets/images - 2025-12-17T234006.767.jpeg,0,0,0,0,1,0
+707,Street_data/safe_streets/images - 2025-12-17T234019.491.jpeg,0,0,0,0,1,0
+708,Street_data/safe_streets/images - 2025-12-17T234021.851.jpeg,1,0,0,0,0,0
+709,Street_data/safe_streets/images - 2025-12-17T234038.408.jpeg,0,0,0,0,1,0
+710,Street_data/safe_streets/images - 2025-12-17T234044.949.jpeg,0,0,0,0,1,0
+711,Street_data/safe_streets/images - 2025-12-17T234109.975.jpeg,0,0,0,0,1,0
+712,Street_data/safe_streets/images - 2025-12-17T234249.443.jpeg,0,0,0,0,1,0
+713,Street_data/safe_streets/images - 2025-12-17T234255.929.jpeg,0,0,0,0,1,0
+714,Street_data/safe_streets/images - 2025-12-17T234305.489.jpeg,0,0,0,0,1,0
+715,Street_data/safe_streets/images - 2025-12-17T234309.286.jpeg,0,0,0,0,1,0
+716,Street_data/safe_streets/images - 2025-12-17T234344.221.jpeg,0,0,0,0,1,0
+717,Street_data/safe_streets/images - 2025-12-17T234347.439.jpeg,0,0,0,0,1,0
+718,Street_data/safe_streets/images - 2025-12-17T234351.603.jpeg,0,0,0,0,1,0
+719,Street_data/safe_streets/images - 2025-12-17T234402.389.jpeg,0,0,0,0,1,0
+720,Street_data/safe_streets/images - 2025-12-17T234408.620.jpeg,0,0,0,0,1,0
+721,Street_data/safe_streets/images - 2025-12-17T234422.727.jpeg,0,0,0,0,1,0
+722,Street_data/safe_streets/images - 2025-12-17T234458.846.jpeg,0,0,0,0,1,0
+723,Street_data/safe_streets/images - 2025-12-17T234740.670.jpeg,0,0,0,0,1,0
+724,Street_data/safe_streets/images - 2025-12-17T234743.209.jpeg,0,0,0,0,1,0
+725,Street_data/safe_streets/images - 2025-12-17T234747.033.jpeg,0,0,0,0,1,0
+726,Street_data/safe_streets/images - 2025-12-17T234827.674.jpeg,0,0,0,0,1,0
+727,Street_data/safe_streets/images - 2025-12-17T234831.421.jpeg,0,0,0,0,1,0
+728,Street_data/safe_streets/images - 2025-12-17T234834.732.jpeg,0,0,0,0,1,0
+729,Street_data/safe_streets/images - 2025-12-17T234859.092.jpeg,0,0,0,0,1,0
+730,Street_data/safe_streets/images - 2025-12-17T234901.421.jpeg,0,0,0,0,1,0
+731,Street_data/safe_streets/images - 2025-12-17T234912.208.jpeg,0,0,0,0,1,0
+732,Street_data/safe_streets/images - 2025-12-17T234915.717.jpeg,0,0,0,0,1,0
+733,Street_data/safe_streets/images - 2025-12-17T234920.063.jpeg,0,0,0,0,1,0
+734,Street_data/safe_streets/images - 2025-12-17T235024.125.jpeg,0,0,0,0,1,0
+735,Street_data/safe_streets/images - 2025-12-17T235101.026.jpeg,0,0,0,0,1,0
+736,Street_data/safe_streets/images - 2025-12-17T235136.035.jpeg,0,0,0,0,1,0
+737,Street_data/safe_streets/images - 2025-12-17T235149.174.jpeg,0,0,0,0,1,0
+738,Street_data/safe_streets/images - 2025-12-17T235158.132.jpeg,0,0,0,0,1,0
+739,Street_data/safe_streets/images - 2025-12-17T235225.085.jpeg,0,0,0,0,1,0
+740,Street_data/safe_streets/images - 2025-12-17T235233.592.jpeg,0,0,0,0,1,0
+741,Street_data/safe_streets/images - 2025-12-17T235242.745.jpeg,0,0,0,0,1,0
+742,Street_data/safe_streets/images - 2025-12-17T235305.545.jpeg,0,0,0,0,1,0
+743,Street_data/safe_streets/images - 2025-12-17T235308.658.jpeg,0,0,0,0,1,0
+744,Street_data/safe_streets/images - 2025-12-17T235319.028.jpeg,0,0,0,0,1,0
+745,Street_data/safe_streets/images - 2025-12-17T235326.571.jpeg,0,0,0,0,1,0
+746,Street_data/safe_streets/images - 2025-12-17T235329.691.jpeg,0,0,0,0,1,0
+747,Street_data/safe_streets/large-img-33691655936223.jpg,0,0,0,0,1,0
+748,Street_data/safe_streets/maxresdefault (1).jpg,0,0,0,0,1,0
+749,Street_data/safe_streets/maxresdefault (2).jpg,0,0,0,0,1,0
+750,Street_data/safe_streets/maxresdefault.jpg,0,0,0,0,1,0
+751,Street_data/safe_streets/oar2.jpg,0,0,0,0,1,0
+752,Street_data/safe_streets/prince-turki-bin-abdulaziz-althani-street-riyadh1-1-67a09d9d2d38a.webp,0,0,0,0,1,0
+753,Street_data/safe_streets/roads-and-streets-in-the-preview-62700.jpg,0,0,0,0,1,0
+754,Street_data/safe_streets/the-luxurious-hyundai-tucson-sports-thumbnail-97204.webp,0,0,0,0,1,0
+755,Street_data/safe_streets/traffic-movement-of-cars-on-thumbnail-209470.webp,0,0,0,0,1,0
+756,Street_data/safe_streets/traffic-movement-of-cars-on-thumbnail-209471.webp,0,0,0,0,1,0
+757,Street_data/safe_streets/traffic-movement-of-cars-on-thumbnail-209473.webp,0,0,0,0,1,0
+758,Street_data/safe_streets/حظر-تجول-9-901x570(1).jpg,1,0,0,0,0,0
+759,Street_data/safe_streets/سفلتت-شارع-القيادة-صنعاء-0-300x200.jpg,0,0,0,0,1,0
+760,Street_data/safe_streets/شارع-السبعين-جدة.jpg,0,0,0,0,1,0
+761,Street_data/safe_streets/شارع-العليا-الرياض.jpg,0,0,0,0,1,0
+762,Street_data/safe_streets/صور-اكتمال-التجهيزات-الفنية-والأمنية-والتنظيمية-والإعلامية-في-ساحة-الاحتفال-بمولد-النور-في-ميدان-السبعين-بالعاصمة-صنعاء.jpg,0,0,0,0,1,0
+763,Street_data/street_trash/000002.jpg,0,0,0,0,1,1
+764,Street_data/street_trash/000005.jpg,0,0,0,0,1,1
+765,Street_data/street_trash/000006.jpg,0,0,0,0,1,1
+766,Street_data/street_trash/000007.jpg,1,0,0,0,0,1
+767,Street_data/street_trash/000008.jpg,1,0,0,0,0,1
+768,Street_data/street_trash/000009.jpg,0,0,0,0,1,1
+769,Street_data/street_trash/000010.jpg,1,0,0,0,0,1
+770,Street_data/street_trash/13-08-11-1904937908.jpg,0,0,0,0,1,1
+771,Street_data/street_trash/1490450866blobid0.jpg,0,0,0,0,1,1
+772,Street_data/street_trash/180046-1-(1).jpg,0,0,0,0,1,1
+773,Street_data/street_trash/198967-780x470.jpeg,0,0,0,0,1,1
+774,Street_data/street_trash/19_2024-638413525578903382-890.jpg,0,0,0,0,1,1
+775,Street_data/street_trash/20190604124439840.jpg,0,0,0,0,1,1
+776,Street_data/street_trash/222624-3e862799-7f18-4725-89a1-5fdf2a42f237.jpg,0,0,0,0,1,1
+777,Street_data/street_trash/258885-5--أكوام--قمامة-تنتظر-عمال-النظافة.jpeg,0,0,0,0,1,1
+778,Street_data/street_trash/891.jpeg,0,0,0,0,1,1
+779,Street_data/street_trash/Alasimahonline2023-07-03-08-15-43-518714.png,1,0,0,0,0,1
+780,Street_data/street_trash/C_PVzcPXsAMZdqw.jpg,0,0,0,0,1,1
+781,Street_data/street_trash/C_VwVT9WAAE3z6-.jpg,1,0,0,0,0,1
+782,Street_data/street_trash/FB_IMG_1656101382626.jpg,1,0,0,0,0,1
+783,Street_data/street_trash/IMG_6397-1200x674.png,0,0,0,0,1,1
+784,Street_data/street_trash/dcbca057-8f6a-4e13-905b-c0b148d570b1.jpeg,0,0,0,0,1,1
+785,Street_data/street_trash/elaosboa41057.jpg,1,0,0,0,0,1
+786,Street_data/street_trash/fdrtgturtiut76y9i7690760.jpeg,1,0,0,0,0,1
+787,Street_data/street_trash/images (10).jpeg,1,0,0,0,0,1
+788,Street_data/street_trash/images (11).jpeg,0,0,0,0,1,1
+789,Street_data/street_trash/images (12).jpeg,0,0,0,0,1,1
+790,Street_data/street_trash/images (13).jpeg,1,0,0,0,0,1
+791,Street_data/street_trash/images (14).jpeg,0,0,0,0,1,1
+792,Street_data/street_trash/images (15).jpeg,0,0,0,0,1,1
+793,Street_data/street_trash/images (16).jpeg,1,0,0,0,0,1
+794,Street_data/street_trash/images (2).jpeg,0,0,0,0,1,1
+795,Street_data/street_trash/images (2).jpg,1,0,0,0,0,1
+796,Street_data/street_trash/images (3).jpeg,0,0,0,0,1,1
+797,Street_data/street_trash/images (3).jpg,0,0,0,0,1,1
+798,Street_data/street_trash/images (4).jpeg,0,0,0,0,1,1
+799,Street_data/street_trash/images (6) (1).jpeg,0,0,0,0,1,1
+800,Street_data/street_trash/images (6) (10).jpeg,0,0,0,0,1,1
+801,Street_data/street_trash/images (6) (11).jpeg,0,0,0,0,1,1
+802,Street_data/street_trash/images (6) (12).jpeg,1,0,0,0,0,1
+803,Street_data/street_trash/images (6) (13).jpeg,0,0,0,0,1,1
+804,Street_data/street_trash/images (6) (14).jpeg,0,0,0,0,1,1
+805,Street_data/street_trash/images (6) (15).jpeg,1,0,0,0,0,1
+806,Street_data/street_trash/images (6) (16).jpeg,0,0,0,0,1,1
+807,Street_data/street_trash/images (6) (17).jpeg,0,0,0,0,1,1
+808,Street_data/street_trash/images (6) (18).jpeg,0,0,0,0,1,1
+809,Street_data/street_trash/images (6) (19).jpeg,1,0,0,0,0,1
+810,Street_data/street_trash/images (6) (2).jpeg,0,0,0,0,1,1
+811,Street_data/street_trash/images (6) (20).jpeg,0,0,0,0,1,1
+812,Street_data/street_trash/images (6) (21).jpeg,0,1,0,0,1,1
+813,Street_data/street_trash/images (6) (22).jpeg,1,0,0,0,0,1
+814,Street_data/street_trash/images (6) (23).jpeg,0,0,0,0,1,1
+815,Street_data/street_trash/images (6) (24).jpeg,0,0,0,0,1,1
+816,Street_data/street_trash/images (6) (25).jpeg,1,0,0,0,0,1
+817,Street_data/street_trash/images (6) (26).jpeg,1,0,0,0,0,1
+818,Street_data/street_trash/images (6) (27).jpeg,0,0,0,0,1,1
+819,Street_data/street_trash/images (6) (28).jpeg,1,0,0,0,0,1
+820,Street_data/street_trash/images (6) (29).jpeg,0,0,0,0,1,1
+821,Street_data/street_trash/images (6) (3).jpeg,0,0,0,0,1,1
+822,Street_data/street_trash/images (6) (30).jpeg,0,0,0,0,1,1
+823,Street_data/street_trash/images (6) (31).jpeg,1,0,0,0,0,1
+824,Street_data/street_trash/images (6) (4).jpeg,1,0,0,0,0,1
+825,Street_data/street_trash/images (6) (5).jpeg,0,0,0,0,1,1
+826,Street_data/street_trash/images (6) (6).jpeg,0,0,0,0,1,1
+827,Street_data/street_trash/images (6) (7).jpeg,0,0,0,0,1,1
+828,Street_data/street_trash/images (6) (8).jpeg,0,0,0,0,1,1
+829,Street_data/street_trash/images (6) (9).jpeg,1,0,0,0,0,1
+830,Street_data/street_trash/images (7) (1).jpeg,1,0,0,0,0,1
+831,Street_data/street_trash/images (7) (10).jpeg,0,0,0,0,1,1
+832,Street_data/street_trash/images (7) (11).jpeg,0,0,0,0,1,1
+833,Street_data/street_trash/images (7) (12).jpeg,0,0,0,0,1,1
+834,Street_data/street_trash/images (7) (13).jpeg,0,0,0,0,1,1
+835,Street_data/street_trash/images (7) (14).jpeg,0,0,0,0,1,1
+836,Street_data/street_trash/images (7) (15).jpeg,0,0,0,0,1,1
+837,Street_data/street_trash/images (7) (16).jpeg,0,0,0,0,1,1
+838,Street_data/street_trash/images (7) (17).jpeg,0,0,0,0,1,1
+839,Street_data/street_trash/images (7) (18).jpeg,0,0,0,0,1,1
+840,Street_data/street_trash/images (7) (19).jpeg,1,0,0,0,0,1
+841,Street_data/street_trash/images (7) (2).jpeg,1,0,0,0,0,1
+842,Street_data/street_trash/images (7) (20).jpeg,0,0,0,0,1,1
+843,Street_data/street_trash/images (7) (21).jpeg,0,0,0,0,1,1
+844,Street_data/street_trash/images (7) (22).jpeg,0,0,0,0,1,1
+845,Street_data/street_trash/images (7) (23).jpeg,0,0,0,0,1,1
+846,Street_data/street_trash/images (7) (24).jpeg,0,0,0,0,1,1
+847,Street_data/street_trash/images (7) (25).jpeg,0,0,0,0,1,1
+848,Street_data/street_trash/images (7) (26).jpeg,1,0,0,0,0,1
+849,Street_data/street_trash/images (7) (27).jpeg,1,0,0,0,0,1
+850,Street_data/street_trash/images (7) (28).jpeg,0,0,0,0,1,1
+851,Street_data/street_trash/images (7) (29).jpeg,0,0,0,0,1,1
+852,Street_data/street_trash/images (7) (3).jpeg,1,0,0,0,0,1
+853,Street_data/street_trash/images (7) (30).jpeg,0,0,0,0,1,1
+854,Street_data/street_trash/images (7) (31).jpeg,0,0,0,0,1,1
+855,Street_data/street_trash/images (7) (4).jpeg,1,0,0,0,0,1
+856,Street_data/street_trash/images (7) (5).jpeg,0,0,0,0,1,1
+857,Street_data/street_trash/images (7) (6).jpeg,0,0,0,0,1,1
+858,Street_data/street_trash/images (7) (7).jpeg,0,0,0,0,1,1
+859,Street_data/street_trash/images (7) (8).jpeg,0,0,0,0,1,1
+860,Street_data/street_trash/images (7) (9).jpeg,1,0,0,0,0,1
+861,Street_data/street_trash/images (8) (1) (1).jpeg,0,0,0,0,1,1
+862,Street_data/street_trash/images (8) (1).jpeg,0,0,0,0,1,1
+863,Street_data/street_trash/images (8) (10) (1).jpeg,0,0,0,0,1,1
+864,Street_data/street_trash/images (8) (10).jpeg,0,0,0,0,1,1
+865,Street_data/street_trash/images (8) (11) (1).jpeg,0,0,0,0,1,1
+866,Street_data/street_trash/images (8) (11).jpeg,0,0,0,0,1,1
+867,Street_data/street_trash/images (8) (12).jpeg,0,0,0,0,1,1
+868,Street_data/street_trash/images (8) (14).jpeg,0,0,0,0,1,1
+869,Street_data/street_trash/images (8) (15).jpeg,1,0,0,0,0,1
+870,Street_data/street_trash/images (8) (16).jpeg,0,0,0,0,1,1
+871,Street_data/street_trash/images (8) (17).jpeg,1,0,0,0,0,1
+872,Street_data/street_trash/images (8) (18).jpeg,0,0,0,0,1,1
+873,Street_data/street_trash/images (8) (2) (1).jpeg,1,0,0,0,0,1
+874,Street_data/street_trash/images (8) (2).jpeg,0,0,0,0,1,1
+875,Street_data/street_trash/images (8) (3) (1).jpeg,1,0,0,0,0,1
+876,Street_data/street_trash/images (8) (3).jpeg,0,0,0,0,1,1
+877,Street_data/street_trash/images (8) (4) (1).jpeg,0,0,0,0,1,1
+878,Street_data/street_trash/images (8) (4).jpeg,0,0,0,0,1,1
+879,Street_data/street_trash/images (8) (5) (1).jpeg,0,0,0,0,1,1
+880,Street_data/street_trash/images (8) (5).jpeg,1,0,0,0,0,1
+881,Street_data/street_trash/images (8) (6) (1).jpeg,0,0,0,0,1,1
+882,Street_data/street_trash/images (8) (6).jpeg,0,0,0,0,1,1
+883,Street_data/street_trash/images (8) (7) (1).jpeg,1,0,0,0,0,1
+884,Street_data/street_trash/images (8) (7).jpeg,1,0,0,0,0,1
+885,Street_data/street_trash/images (8) (8) (1).jpeg,1,0,0,0,0,1
+886,Street_data/street_trash/images (8) (8).jpeg,1,0,0,0,0,1
+887,Street_data/street_trash/images (8) (9) (1).jpeg,0,0,0,0,1,1
+888,Street_data/street_trash/images (8) (9).jpeg,0,0,0,0,1,1
+889,Street_data/street_trash/images (8).jpeg,0,0,0,0,1,1
+890,Street_data/street_trash/images (9).jpeg,0,0,0,0,1,1
+891,Street_data/street_trash/images - 2025-12-17T233457.079.jpeg,1,0,0,0,0,1
+892,Street_data/street_trash/images - 2025-12-17T233459.604.jpeg,0,0,0,0,1,1
+893,Street_data/street_trash/images.jpeg,0,0,0,0,1,1
+894,Street_data/street_trash/images.jpg,1,0,0,0,0,1
+895,Street_data/street_trash/smal9201015174027.jpg,0,0,0,0,1,1
+896,Street_data/street_trash/القمامة-في-شوارع-محافظة-إب.jpg,1,0,0,0,0,1
+897,Street_data/street_trash/تراكم-القمامة-بصنعاء.jpg,0,0,0,0,1,1
+898,Street_data/street_trash/سيارة-قمامة-وتنظيف-الشوارع.jpeg,1,0,0,0,0,1
